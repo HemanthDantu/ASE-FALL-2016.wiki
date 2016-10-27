@@ -7,7 +7,7 @@ home page
 
 ![](https://github.com/HemanthDantu/ASE-FALL-2016/blob/master/Lab%209/Documentation/Input.png)
 
-![](https://github.com/HemanthDantu/ASE-FALL-2016/blob/master/Lab%209/Documentation/JSON%20Output.png)
+![](https://github.com/HemanthDantu/ASE-FALL-2016/blob/master/Lab%209/Documentation/Output.jpg)
 
 server test using url 
 
